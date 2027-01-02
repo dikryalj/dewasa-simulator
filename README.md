@@ -142,4 +142,4 @@ dewasa-simulator/
 
 Dirilis di bawah lisensi **MIT** — bebas dipakai, dimodifikasi, dan dibagikan kembali dengan menyertakan kredit pencipta. Lihat berkas [LICENSE](LICENSE) untuk detail lengkap.
 
-Dibuat oleh **Dikry Al Janata** ([@dikryalj](https://github.com/dikryalj)).
+Dibuat oleh **Dikry** ([@dikryalj](https://github.com/dikryalj)).
